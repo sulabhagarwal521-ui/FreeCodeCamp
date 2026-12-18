@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eeeeee;
+  color: #333;
+  margin: 0;
+  text-align: center;
+}
+
+#main {
+  padding: 20px;
+  margin: 20px;
+}
+
+#title {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+#img-div {
+  background-color: white;
+  padding: 20px;
+  margin: 20px auto;
+}
+
+#image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+#img-caption {
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+#tribute-info {
+  max-width: 700px;
+  margin: 30px auto;
+  line-height: 1.6;
+}
+
+#tribute-link {
+  color: blue;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+#tribute-link:hover {
+  text-decoration: underline;
+}
