@@ -1,0 +1,47 @@
+.cover-image img {
+  max-width: 100%;
+}
+.cover-image {
+  padding: 8vw 3vw;
+  background-color: lightgray;
+  grid-area: cover-image;
+}
+
+.newspaper-layout {
+  grid-template-columns: repeat(3,1fr);
+  grid-template-rows: auto repeat(3, 1fr);
+  display: grid;
+  gap: 2vw;
+  grid-template-areas:
+  "title title title"
+  "feature-article feature-article cover-image"
+  "secondary-article secondary-article cover-image"
+  "small-article1 small-article2 small-article3";
+}
+
+.title {
+  grid-area: title;
+  text-align: center;
+}
+.feature-article {
+  grid-area: feature-article;
+}
+.secondary-article {
+  grid-area: secondary-article;
+}
+.cover-image {
+  grid-area: cover-image;
+}
+.small-article1 {
+  grid-area: small-article1;
+}
+.small-article2 {
+  grid-area: small-article2;
+}
+.small-article3 {
+  grid-area: small-article3;
+}
+.cover-image img {
+  max-width: 100%;
+}
+
