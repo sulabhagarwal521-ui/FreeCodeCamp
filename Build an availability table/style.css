@@ -1,0 +1,143 @@
+:root {
+  --color0: #f1f5f9;
+  --color1: #d1fae5;
+  --color2: #6ee7b7;
+  --color3: #34d399;
+  --color4: #059669;
+  --color5: #064e3b;
+  --solid-border: 2px solid #334155;
+  --dashed-border: 2px dashed #94a3b8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  max-width: 750px;
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+
+caption {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #0f172a;
+}
+
+thead th {
+  padding: 12px 8px;
+  background-color: #1e293b;
+  color: #ffffff;
+  font-weight: 600;
+  text-align: center;
+  border: 1px solid #334155;
+}
+
+th.time {
+  padding: 12px 14px;
+  text-align: right;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #475569;
+  background-color: #f8fafc;
+  border-right: 2px solid #334155;
+  white-space: nowrap;
+}
+
+td {
+  height: 38px;
+  border-left: 1px solid #cbd5e1;
+  border-right: 1px solid #cbd5e1;
+}
+
+.sharp td {
+  border-bottom: var(--solid-border);
+}
+
+.half td {
+  border-bottom: var(--dashed-border);
+}
+
+.available-0 {
+  background-color: var(--color0);
+}
+
+.available-1 {
+  background-color: var(--color1);
+}
+
+.available-2 {
+  background-color: var(--color2);
+}
+
+.available-3 {
+  background-color: var(--color3);
+}
+
+.available-4 {
+  background-color: var(--color4);
+}
+
+.available-5 {
+  background-color: var(--color5);
+}
+
+#legend {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.legend-bar-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.legend-label {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+#legend-gradient {
+  width: 240px;
+  height: 20px;
+  border: 1px solid #334155;
+  border-radius: 4px;
+  background-image: linear-gradient(
+    to right,
+    var(--color0) 0% 16%,
+    var(--color1) 16% 33%,
+    var(--color2) 33% 50%,
+    var(--color3) 50% 66%,
+    var(--color4) 66% 83%,
+    var(--color5) 83% 100%
+  );
+}
