@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KeyCraft | Custom Mechanical Keyboards</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header & Navigation (Tests 1 - 10 & 23) -->
+  <header id="header">
+    <div class="logo-container">
+      <img 
+        id="header-img" 
+        src="https://unsplash.com" 
+        alt="KeyCraft Logo"
+      >
+      <span class="brand-name">KeyCraft</span>
+    </div>
+
+    <nav id="nav-bar">
+      <a class="nav-link" href="#features">Features</a>
+      <a class="nav-link" href="#demo">Sound Test</a>
+      <a class="nav-link" href="#pricing">Models</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero & Email Form Section (Tests 13 - 22) -->
+    <section id="hero">
+      <h1>Precision Typing, Redefined.</h1>
+      <p>Handcrafted aluminum mechanical keyboards built for developers, gamers, and creators.</p>
+      
+      <form id="form" action="https://www.freecodecamp.org/email-submit" method="POST">
+        <input 
+          id="email" 
+          name="email" 
+          type="email" 
+          placeholder="Enter your email for early access" 
+          required
+        >
+        <input id="submit" type="submit" value="Get Early Access">
+      </form>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features">
+      <h2>Why Choose KeyCraft?</h2>
+      <div class="features-container">
+        <div class="feature-card">
+          <h3>CNC Aluminum Body</h3>
+          <p>Machined from solid 6063 aerospace-grade aluminum for unmatched durability and weight.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Hot-Swappable PCB</h3>
+          <p>Change your switches in seconds without soldering. Compatible with 3-pin and 5-pin switches.</p>
+        </div>
+        <div class="feature-card">
+          <h3>QMK / VIA Support</h3>
+          <p>Fully remap every key, create custom macros, and customize RGB lighting effortlessly.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Section (Tests 11 - 12) -->
+    <section id="demo">
+      <h2>Hear the Difference</h2>
+      <p>Listen to our custom lubed tactile switches in action.</p>
+      <div class="video-wrapper">
+        <iframe 
+          id="video" 
+          width="560" 
+          height="315" 
+          src="https://youtube.com" 
+          title="Mechanical Keyboard Sound Test" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <!-- Pricing / Models Section -->
+    <section id="pricing">
+      <h2>Choose Your Layout</h2>
+      <div class="pricing-container">
+        <div class="price-card">
+          <h3>KC-65 Compact</h3>
+          <p class="price">$149</p>
+          <ul>
+            <li>65% Compact Layout</li>
+            <li>Wired USB-C Connection</li>
+            <li>PBT Double-Shot Keycaps</li>
+          </ul>
+          <button class="select-btn">Select</button>
+        </div>
+
+        <div class="price-card featured">
+          <h3>KC-75 Pro</h3>
+          <p class="price">$199</p>
+          <ul>
+            <li>75% Layout + Rotary Knob</li>
+            <li>Tri-Mode Wireless / Bluetooth</li>
+            <li>Gasket-Mounted Acoustic Foam</li>
+          </ul>
+          <button class="select-btn">Select</button>
+        </div>
+
+        <div class="price-card">
+          <h3>KC-100 Full</h3>
+          <p class="price">$229</p>
+          <ul>
+            <li>Full 100% Layout with Numpad</li>
+            <li>Tri-Mode Wireless / Bluetooth</li>
+            <li>Aluminum Switch Plate</li>
+          </ul>
+          <button class="select-btn">Select</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <p>&copy; 2026 KeyCraft Mechanicals. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
